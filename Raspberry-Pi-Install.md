@@ -1,0 +1,1 @@
+If you would like to use a fully self contained raspberry pi 3 to run cgate/homebridge you are in luck.
